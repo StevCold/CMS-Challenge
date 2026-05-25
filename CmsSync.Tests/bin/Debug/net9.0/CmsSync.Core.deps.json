@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "CmsSync.Core/1.0.0": {
+        "runtime": {
+          "CmsSync.Core.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CmsSync.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

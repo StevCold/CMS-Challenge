@@ -1,0 +1,22 @@
+@CmsSync.Api_HostAddress = http://localhost:5000
+
+### List entities as admin
+GET {{CmsSync.Api_HostAddress}}/api/entities
+Authorization: Basic YWRtaW5AZXhhbXBsZS5jb206QWRtaW4xMjMh
+
+### List entities as regular user
+GET {{CmsSync.Api_HostAddress}}/api/entities
+Authorization: Basic cmVndWxhckBleGFtcGxlLmNvbTpQYXNzMTIzIQ==
+
+### Ingest CMS events
+POST {{CmsSync.Api_HostAddress}}/cms/events
+Authorization: Basic Y21zLXdlYmhvb2stMDE6YTxiMmMzZDQtZTVmNi03ODkwLWFiY2QtZWYxMjM0NTY3ODkw
+Content-Type: application/json
+
+[
+  { "type": "publish", "id": "article-1", "payload": { "title": "Hello World" }, "version": 1, "timestamp": "2024-01-01T00:00:00Z" }
+]
+
+### Admin disable entity locally
+POST {{CmsSync.Api_HostAddress}}/api/entities/article-1/disable
+Authorization: Basic YWRtaW5AZXhhbXBsZS5jb206QWRtaW4xMjMh
